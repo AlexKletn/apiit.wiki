@@ -7,6 +7,6 @@
   * [ ] wrapper for use with vue
   * [ ] wrapper for use with angular
   * [ ] generate from swagger
-* [ ] Improvements
-  * [ ] Simplify paramsConfig
+* [x] Improvements
+  * [x] Simplify paramsConfig
 * [x] documentation website
